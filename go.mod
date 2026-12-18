@@ -11,4 +11,4 @@
 // embed, exactly like github.com/hanzoai/captable and github.com/hanzoai/plans.
 module github.com/hanzoai/trust
 
-go 1.26.5
+go 1.27.1
